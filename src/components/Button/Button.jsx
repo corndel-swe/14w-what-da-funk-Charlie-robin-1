@@ -1,14 +1,21 @@
 import "./Button.css";
 
-const Button = ({ isSecondary }) => {
+const Button = ({ isSecondary, buttonText, isInverted, inCaps }) => {
   let buttonStyles = ["button"];
 
   if (!isSecondary) {
     buttonStyles.push("primary");
   } else {
+    buttonStyles.push("secondary")
   }
 
-  return <button className={buttonStyles.join(" ")}>Button Text</button>;
+  if(isInverted) {
+    buttonStyles.push("inverted")
+  }
+
+  const text = inCaps ? buttonText.toUpperCase() : buttonText
+
+  return <button className={buttonStyles.join(" ")}>{text}</button>;
 };
 
 export default Button;

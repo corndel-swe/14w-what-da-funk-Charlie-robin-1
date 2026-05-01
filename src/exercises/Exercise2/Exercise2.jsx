@@ -5,19 +5,19 @@ import Button from "../../components/Button/Button";
 const Exercise2 = (props) => {
   return (
     <section>
-      <h2 class="heading">E2 : Action</h2>
+      <h2 className="heading">E2 : Action</h2>
       <div className="button-section">
         {/* This button only receives the required 'buttonText' prop set to "Primary". */}
-        <Button />
+        <Button buttonText={"Primary"}/>
         {/* This button receives 'buttonText' set to "Secondary" and the boolean 'isSecondary' as true. */}
-        <Button />
+        <Button buttonText={"Secondary"} isSecondary={true}/>
         {/* This button receives 'buttonText' as "Invert" and the boolean 'isInverted' as true. */}
-        <Button />
+        <Button buttonText={"Invert"} isInverted={true}/>
         {/* This button receives 'buttonText'as "Invert" and the boolean 'isInverted' as true and 'isSecondary' as true. */}
-        <Button />
+        <Button buttonText={"Invert"} isInverted={true} isSecondary={true}/>
         {/* This button receives 'buttonText' as "caps" and the boolean 'inCaps' for
         capitalization as true. */}
-        <Button />
+        <Button buttonText={"caps"} inCaps={true}/>
       </div>
     </section>
   );
